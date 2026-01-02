@@ -8,7 +8,18 @@
       "Bash(python3:*)",
       "Bash(netstat:*)",
       "Bash(timeout 5 curl:*)",
-      "Bash(__NEW_LINE__ echo \"\")"
+      "Bash(__NEW_LINE__ echo \"\")",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(test:*)",
+      "Bash(timeout 300 python:*)",
+      "WebSearch",
+      "WebFetch(domain:www.better-auth.com)",
+      "Bash(alembic init:*)",
+      "Bash(alembic revision:*)",
+      "Bash(alembic upgrade:*)",
+      "Bash(timeout 5 python:*)",
+      "Bash(cat:*)"
     ],
     "deny": [],
     "ask": []

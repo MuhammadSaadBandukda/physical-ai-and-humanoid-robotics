@@ -3,9 +3,17 @@ title: Week 3 - ROS 2 Architecture
 sidebar_label: Week 3 - ROS 2 Arch
 ---
 
+import LocalizedContent from '@site/src/components/LocalizedContent';
+
 # Week 3: The Robotic Nervous System (ROS 2)
 
+<LocalizedContent lang="EN">
 > **Learning Objective:** With our robot sensing its environment, we now need a way for its various "brains" and "organs" to communicate. This week introduces the core architectural concepts of ROS 2: Nodes, Topics, and Services.
+</LocalizedContent>
+
+<LocalizedContent lang="UR">
+> **سیکھنے کا مقصد:** ہمارے روبوٹ کے اپنے ماحول کو محسوس کرنے کے ساتھ، اب ہمیں اس کے مختلف 'دماغوں' اور 'اعضاء' کے لیے بات چیت کرنے کے لیے ایک طریقہ کی ضرورت ہے۔ یہ ہفتہ ROS 2 کے بنیادی آرکیٹیکچرل تصورات متعارف کراتا ہے: نوڈس، ٹاپکس، اور سروسز۔
+</LocalizedContent>
 
 ## 3.1 What is ROS 2?
 

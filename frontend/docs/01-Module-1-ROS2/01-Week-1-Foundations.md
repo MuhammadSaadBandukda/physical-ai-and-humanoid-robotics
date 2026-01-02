@@ -3,13 +3,25 @@ title: Week 1 - Foundations
 sidebar_label: Week 1 - Foundations
 ---
 
+import LocalizedContent from '@site/src/components/LocalizedContent';
+
 # Week 1: Foundations of Embodied Intelligence
 
+<LocalizedContent lang="EN">
 > **Learning Objective:** By the end of this week, you will understand the distinction between "Disembodied AI" (LLMs) and "Embodied AI" (Robots), and you will have configured your development workstation—whether it is a Digital Twin (RTX) or a Physical Robot (Jetson).
 
 ## 1.1 The Great Divide: Disembodied vs. Embodied AI
 
 Traditional AI (like ChatGPT) is **disembodied**. It lives on a server, processes text or images, and outputs data. It has no physical body, no sensors to touch the world, and no actuators to change it.
+</LocalizedContent>
+
+<LocalizedContent lang="UR">
+> **سیکھنے کا مقصد:** اس ہفتے کے آخر تک، آپ "غیر مجسم AI" (LLMs) اور "مجسم AI" (روبوٹ) کے درمیان فرق کو سمجھ جائیں گے، اور آپ نے اپنا ڈویلپمنٹ ورک اسٹیشن ترتیب دے دیا ہوگا—خواہ وہ ڈیجیٹل ٹوئن (RTX) ہو یا فزیکل روبوٹ (Jetson)۔
+
+## 1.1 عظیم تقسیم: غیر مجسم بمقابلہ مجسم AI
+
+روایتی AI (جیسے ChatGPT) **غیر مجسم** ہے۔ یہ ایک سرور پر رہتا ہے، متن یا تصاویر پر کارروائی کرتا ہے، اور ڈیٹا آؤٹ پٹ کرتا ہے۔ اس کا کوئی مادی جسم نہیں ہے، دنیا کو چھونے کے لیے کوئی سینسر نہیں ہے، اور اسے بدلنے کے لیے کوئی ایکچیوٹرز (actuators) نہیں ہیں۔
+</LocalizedContent>
 
 **Embodied Intelligence**, or Physical AI, refers to intelligent systems that have:
 1.  **A Physical Body:** Defined by kinematics (joints, links) and dynamics (mass, inertia).

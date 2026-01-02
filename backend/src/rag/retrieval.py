@@ -9,14 +9,15 @@ import numpy as np
 class RAGRetrievalService:
     """Service to retrieve relevant chunks from Qdrant"""
 
-    def __init__(self, qdrant_url: str, collection_name: str = "textbook_chunks"):
+    def __init__(self, qdrant_url: str, qdrant_api_key: str = "", collection_name: str = "textbook_chunks"):
         """Initialize the retrieval service
 
         Args:
             qdrant_url: URL to Qdrant vector database
+            qdrant_api_key: API key for Qdrant (if required)
             collection_name: Name of the Qdrant collection
         """
-        self.client = QdrantClient(url=qdrant_url)
+        self.client = QdrantClient(url=qdrant_url, api_key=qdrant_api_key if qdrant_api_key else None)
         self.collection_name = collection_name
 
     def ensure_collection_exists(self) -> bool:
@@ -45,18 +46,19 @@ class RAGRetrievalService:
             List of relevant chunks with metadata
         """
         try:
-            results = self.client.search(
+            results = self.client.query_points(
                 collection_name=self.collection_name,
-                query_vector=query_embedding,
+                query=query_embedding,
                 limit=limit,
             )
 
             chunks = []
-            for result in results:
+            for result in results.points:
                 chunk = {
                     "score": result.score,
                     "text": result.payload.get("text", ""),
-                    "source": result.payload.get("relative_path", ""),
+                    "source": result.payload.get("filename", ""),
+                    "relative_path": result.payload.get("relative_path", ""),
                     "title": result.payload.get("title", ""),
                     "module": result.payload.get("module", ""),
                 }
@@ -65,4 +67,6 @@ class RAGRetrievalService:
             return chunks
         except Exception as e:
             print(f"Error retrieving chunks: {e}")
+            import traceback
+            traceback.print_exc()
             return []

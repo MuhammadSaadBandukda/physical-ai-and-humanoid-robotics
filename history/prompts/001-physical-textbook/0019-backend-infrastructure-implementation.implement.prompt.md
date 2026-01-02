@@ -14,7 +14,7 @@ links:
   spec: /specs/001-physical-textbook/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: https://github.com/MuhammadSaadBandukda/physical-ai-and-humanoid-robotics/pull/1
 files:
   - infrastructure/docker/dev.amd64.Dockerfile
   - infrastructure/docker/dev.arm64.Dockerfile

@@ -3,9 +3,17 @@ title: Week 4 - Packages
 sidebar_label: Week 4 - Packages
 ---
 
+import LocalizedContent from '@site/src/components/LocalizedContent';
+
 # Week 4: Packaging and Launching
 
+<LocalizedContent lang="EN">
 > **Learning Objective:** Now that we understand how ROS 2 components communicate, this week focuses on how to organize our code into reusable packages and automate their startup with launch files.
+</LocalizedContent>
+
+<LocalizedContent lang="UR">
+> **سیکھنے کا مقصد:** اب جب کہ ہم سمجھتے ہیں کہ ROS 2 کے اجزاء کیسے بات چیت کرتے ہیں، یہ ہفتہ اس بات پر توجہ مرکوز کرتا ہے کہ اپنے کوڈ کو دوبارہ استعمال کے قابل پیکجز میں کیسے ترتیب دیا جائے اور لانچ فائلوں کے ساتھ ان کے اسٹارٹ اپ کو خودکار بنایا جائے۔
+</LocalizedContent>
 
 ## 4.1 ROS 2 Packages: Organizing Your Code
 

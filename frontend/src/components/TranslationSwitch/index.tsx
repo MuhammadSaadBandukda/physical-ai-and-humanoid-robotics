@@ -9,13 +9,6 @@ const TranslationSwitch: React.FC = () => {
 
   const toggleLanguage = () => {
     if (language === 'EN') {
-      // Intentional Fallback for Prototype: Show Error
-      setShowToast(true);
-      // We DO NOT actually switch state to 'UR' to avoid breaking the UI with missing content,
-      // OR we switch it but acknowledge the content won't change.
-      // Per task requirements: "Switch the visual state... Trigger a Toast".
-      
-      // Let's toggle it to show the visual change, but the content won't actually translate yet.
       setLanguage('UR');
     } else {
       setLanguage('EN');

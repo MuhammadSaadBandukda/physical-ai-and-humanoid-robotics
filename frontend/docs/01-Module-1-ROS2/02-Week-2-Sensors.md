@@ -3,9 +3,17 @@ title: Week 2 - Sensors
 sidebar_label: Week 2 - Sensors
 ---
 
+import LocalizedContent from '@site/src/components/LocalizedContent';
+
 # Week 2: The Robot's Senses
 
+<LocalizedContent lang="EN">
 > **Learning Objective:** A robot without sensors is a statue. This week, we give our agent "eyes" and "ears" to perceive the environment. We will cover the "Holy Trinity" of robotics perception: LiDAR, Depth Cameras, and IMUs.
+</LocalizedContent>
+
+<LocalizedContent lang="UR">
+> **سیکھنے کا مقصد:** سینسر کے بغیر روبوٹ ایک مجسمہ ہے۔ اس ہفتے، ہم اپنے ایجنٹ کو ماحول کو محسوس کرنے کے لیے 'آنکھیں' اور 'کان' دیں گے۔ ہم روبوٹکس پرسیپشن کی 'مقدس تثلیث' کا احاطہ کریں گے: LiDAR، ڈیپتھ کیمرے، اور IMUs۔
+</LocalizedContent>
 
 ## 2.1 Proprioception vs. Exteroception
 

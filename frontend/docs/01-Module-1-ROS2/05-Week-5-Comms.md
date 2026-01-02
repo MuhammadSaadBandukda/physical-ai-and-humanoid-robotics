@@ -3,9 +3,17 @@ title: Week 5 - Comms
 sidebar_label: Week 5 - Comms
 ---
 
+import LocalizedContent from '@site/src/components/LocalizedContent';
+
 # Week 5: Advanced Communication Patterns (Actions & Interfaces)
 
+<LocalizedContent lang="EN">
 > **Learning Objective:** We've mastered the basics of Nodes, Topics, and Services. This week, we elevate our communication skills by learning about ROS 2 Actions for long-running tasks and Custom Interfaces for defining our own message types.
+</LocalizedContent>
+
+<LocalizedContent lang="UR">
+> **سیکھنے کا مقصد:** ہم نے نوڈس، ٹاپکس، اور سروسز کی بنیادی باتوں میں مہارت حاصل کر لی ہے۔ اس ہفتے، ہم طویل عرصے تک چلنے والے کاموں کے لیے ROS 2 ایکشنز اور اپنی پیغام کی اقسام کی وضاحت کے لیے کسٹم انٹرفیس کے بارے میں جان کر اپنی مواصلاتی مہارتوں کو بڑھائیں گے۔
+</LocalizedContent>
 
 ## 5.1 Limitations of Topics & Services
 

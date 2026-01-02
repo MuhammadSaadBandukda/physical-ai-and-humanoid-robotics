@@ -1,0 +1,17 @@
+/* Navbar Content Styles */
+
+.colorModeToggle {
+  margin-right: 0.5rem;
+}
+
+.authButtonWrapper {
+  display: flex;
+  align-items: center;
+  margin-left: 0.75rem;
+}
+
+@media (max-width: 996px) {
+  .authButtonWrapper {
+    margin-left: 0.5rem;
+  }
+}

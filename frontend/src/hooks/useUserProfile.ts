@@ -1,51 +1,25 @@
-import { useState, useEffect } from 'react';
+import { useAuth } from '../context/AuthContext';
 
 // Define the User Profile interface based on the Spec
 export interface UserProfile {
   id: string;
   email: string;
-  hardwareProfile: 'RTX' | 'Jetson';
+  hardwareProfile: 'RTX' | 'JETSON';
   language: 'EN' | 'UR';
 }
 
 export const useUserProfile = () => {
-  const [user, setUser] = useState<UserProfile | null>(null);
-  const [loading, setLoading] = useState<boolean>(true);
-  const [error, setError] = useState<string | null>(null);
+  const { user, loading } = useAuth();
 
-  useEffect(() => {
-    const fetchProfile = async () => {
-      try {
-        setLoading(true);
-        
-        // MOCK IMPLEMENTATION (Since Backend T006-T010 is deferred)
-        // In a real scenario, this would be:
-        // const response = await fetch('/api/user/profile');
-        // const data = await response.json();
-        
-        // Simulating network delay
-        await new Promise(resolve => setTimeout(resolve, 1000));
-
-        // Mock Data
-        const mockUser: UserProfile = {
-          id: 'mock-user-123',
-          email: 'student@university.edu',
-          hardwareProfile: 'RTX', // This would normally come from the DB
-          language: 'EN'
-        };
-
-        console.log('✅ [T015] Fetched User Profile (Mock):', mockUser);
-        setUser(mockUser);
-      } catch (err) {
-        console.error('❌ [T015] Failed to fetch profile:', err);
-        setError('Failed to load user profile');
-      } finally {
-        setLoading(false);
+  // Transform auth user to UserProfile format
+  const profile: UserProfile | null = user
+    ? {
+        id: user.id,
+        email: user.email,
+        hardwareProfile: user.hardware_profile.toUpperCase() as 'RTX' | 'JETSON',
+        language: 'EN', // Default language
       }
-    };
+    : null;
 
-    fetchProfile();
-  }, []);
-
-  return { user, loading, error };
+  return { user: profile, loading, error: null };
 };
